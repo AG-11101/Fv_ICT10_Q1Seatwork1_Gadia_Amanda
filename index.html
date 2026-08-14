@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+    <title>★ my blog ★</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            background-color: #d8c2a8;
+            font-family: Arial, sans-serif;
+            color: #4b3025;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background-color: #f5eadb;
+            border: 5px solid #5b3a29;
+            box-shadow: 8px 8px #36bfc1;
+        }
+
+        header {
+            background-color: #39c6c8;
+            color: #fff8ed;
+            text-align: center;
+            padding: 25px;
+            border-bottom: 5px solid #5b3a29;
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: Georgia, serif;
+            font-size: 40px;
+            font-style: italic;
+            text-shadow: 3px 3px #5b3a29;
+        }
+
+        header p {
+            margin-bottom: 0;
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background-color: #5b3a29;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: #72e4e5;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 15px;
+            font-size: 13px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .content {
+            padding: 25px;
+        }
+
+        .title {
+            color: #15999b;
+            font-family: Georgia, serif;
+            font-style: italic;
+        }
+
+        #result {
+            background-color: #fffaf3 !important;
+            border: 2px dashed #39c6c8;
+            padding: 20px;
+            line-height: 1.8;
+            border-radius: 5px;
+        }
+
+        .sticker {
+            text-align: center;
+            color: #15999b;
+            font-size: 20px;
+            margin: 10px;
+        }
+
+        footer {
+            background-color: #39c6c8;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>★ my little blog ★</h1>
+            <p>WELCOME 2 MY WORLD ♡</p>
+        </header>
+
+        <nav>
+            <a href="#">HOME</a>
+            <a href="#">ABOUT ME</a>
+            <a href="#">FAVES</a>
+            <a href="#">TRAVEL</a>
+        </nav>
+
+        <div class="content">
+
+            <div class="sticker">
+                ✿ ☆ ✿ ☆ ✿
+            </div>
+
+            <h2 class="title">♡ all about me...</h2>
+
+            <div id="result"></div>
+
+            <div class="sticker">
+                ☆ xoxo ☆
+            </div>
+
+        </div>
+
+        <footer>
+            made with ♡ &nbsp; | &nbsp; best viewed in 2005
+        </footer>
+
+    </div>
+
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
